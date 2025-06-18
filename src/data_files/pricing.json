@@ -1,9 +1,10 @@
 {
-  "title": "Simple, Transparent Pricing",
-  "subTitle": "Boost efficiency with ScrewFast's clear, value-driven plans.",
+  "title": "Se interessou em ter seu ambiente renovado?",
+  "subTitle": "Melhore a qualidade do seu lar com nossos serviços.",
   "badge": "Best value",
-  "thirdOption": "Enterprise Solutions?",
-  "btnText": "Get a Custom Quote",
+  "thirdOption": "Entre em contato",
+  "btnText": "Pedir um orçamento",
+  "linkToRedirect": "/products",
 
   "starterKit": {
     "name": "Starter Kit",
@@ -17,7 +18,7 @@
       "Standard support"
     ],
     "purchaseBtnTitle": "Get the Starter Kit",
-    "purchaseLink": "#"
+    "purchaseLink": "/products"
   },
 
   "professionalToolbox": {

@@ -3,12 +3,12 @@ import ogImageSrc from "@images/social.png";
 
 
 export const SITE = {
-  title: "ScrewFast",
-  tagline: "Top-quality Hardware Tools",
-  description: "ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs. Start exploring and contact our sales team for superior quality and reliability.",
-  description_short: "ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs.",
-  url: "https://screwfast.uk",
-  author: "Emil Gulamov",
+  title: "JM Renovações",
+  tagline: "Serviços de Remodelação de Ambientes",
+  description: "Há mais de 10 anos renovando ambientes e transformando lares com precisão e qualidade.",
+  description_short: "Há mais de 10 anos renovando ambientes e transformando lares.",
+  url: "https://www.jmrenovacoes.com",
+  author: "oheberson_",
 };
 
 export const SEO = {
